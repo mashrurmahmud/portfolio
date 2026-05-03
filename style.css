@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    box-shadow: 3px 3px 30px grey;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+ul{
+    display: flex;
+    gap: 10px;
+
+}
+ul li{
+    list-style-type: none;
+}
+
+ul li a{
+    text-decoration: none;
+
+
+}
+
+nav ul li a{
+    display: inline-block;
+    padding: 20px;
+}
+
+nav div img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    box-shadow: 3px 4px 30px grey;
+}
+
