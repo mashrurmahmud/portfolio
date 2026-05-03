@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
     <link rel="stylesheet" href="./style.css">
     <link rel="stylesheet" href="./src/output.css">
     
@@ -13,6 +17,9 @@
         <nav class="container mx-auto ">
             <div>
                 <img  src="./img/ChatGPT Image May 3, 2026, 10_55_55 PM.png" alt="">
+            </div>
+            <div>
+                <input class=" border-1 shadow-lg rounded-full p-3" type="search"  class="search">
             </div>
             <div>
                 <ul>
@@ -119,8 +126,55 @@
 
     </section>
 
+    <section class="image_sliding">
+        
+        <!-- <div class="container mx-auto" >
+            <div class="">
+                <div>
+                     <img class="swiper w-[300px] h-[150px] object-cover" src="./img/pexels-fotios-photos-16129705.jpg" alt="">
+                </div>
+                <div>
+                    <img class="swiper w-[300px] h-[150px] object-cover" src="./img/pexels-fotios-photos-16129724.jpg" alt="">
+                </div>
+                <div>
+                     <img class=" swiper w-[300px] h-[150px] object-cover" src="./img/pexels-qaarif-12495614.jpg" alt="">
+                </div>
+            </div>
+        </div> -->
+
+   
+    </section>
+    
+  <section>
+    <div class="container mx-auto">
+        
+    <div class="swiper">
+  <!-- Additional required wrapper -->
+  <div class="swiper-wrapper">
+    <!-- Slides -->
+    <div class="swiper-slide"><img class="w-full h-full object-cover" src="./img/pexels-fotios-photos-16129705.jpg" alt=""></div>
+    <div class="swiper-slide"><img class="w-full h-full object-cover" src="./img/pexels-fotios-photos-16129724.jpg" alt=""></div>
+    <div class="swiper-slide"><img class="w-full h-full object-cover" src="./img/pexels-qaarif-12495614.jpg" alt=""></div>
+    ...
+  </div>
+  <!-- If we need pagination -->
+  <div class="swiper-pagination"></div>
+
+  <!-- If we need navigation buttons -->
+  <div class="swiper-button-prev"></div>
+  <div class="swiper-button-next"></div>
+
+  <!-- If we need scrollbar -->
+  <div class="swiper-scrollbar"></div>
+</div>
+    </div>
+  </section>
+
     </main>
     <footer></footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  
+     <script src="./app.js"></script>
 </body>
 </html>
